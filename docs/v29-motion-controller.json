@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "assertions": 138,
+  "scope": "Actual controller in EN/JA DOM fixtures: pause/resume, visibility, offscreen pause, reduced-motion, missing API fallback. Not a rendered animation test."
+}

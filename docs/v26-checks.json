@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "assertions": 553,
+  "routes": 148,
+  "module_pages": 28,
+  "domain_pages": 16,
+  "directory_photo_tiles": 16,
+  "leadership_profiles": 26,
+  "career_reference_cards": 6,
+  "scope": "static generated markup and atlas references, not a browser screenshot"
+}

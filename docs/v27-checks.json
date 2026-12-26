@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "assertions": 653,
+  "route_count": 148,
+  "homepage_languages": 2,
+  "hero_image_removed": true,
+  "architecture_links_per_home": 6,
+  "number_selectors_per_home": 4,
+  "domain_photo_tiles_per_home": 8,
+  "scope": "Static markup and disk references; real browser rendering/interaction not certified."
+}

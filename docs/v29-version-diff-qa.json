@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "inner_canonical_pages_byte_identical_except_new_CSS_link": 146,
+  "additional_html_documents_unchanged_except_new_CSS_link": 4,
+  "all_inherited_asset_files_byte_identical": 67,
+  "new_controller_only_on_homepages": true,
+  "scope": "Verified V28\u2192V29 unchanged inner-page HTML after stripping only added stylesheet link; unchanged inherited assets. New stylesheet scope is homepage-only selectors; actual rendered equivalence not certified."
+}

@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "files": 3,
+  "media": [
+    {
+      "file": "brand-fallback.webm",
+      "duration_seconds": 20.023,
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "opus",
+          "codec_type": "audio"
+        }
+      ],
+      "decode": "PASS",
+      "captions": [
+        {
+          "track": "brand-en.vtt",
+          "cues": 4,
+          "end_seconds": 20.0
+        },
+        {
+          "track": "brand-ja.vtt",
+          "cues": 4,
+          "end_seconds": 20.0
+        }
+      ]
+    },
+    {
+      "file": "brand.mp4",
+      "duration_seconds": 20.0,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "decode": "PASS",
+      "captions": [
+        {
+          "track": "brand-en.vtt",
+          "cues": 4,
+          "end_seconds": 20.0
+        },
+        {
+          "track": "brand-ja.vtt",
+          "cues": 4,
+          "end_seconds": 20.0
+        }
+      ]
+    },
+    {
+      "file": "signal.mp4",
+      "duration_seconds": 15.0,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "decode": "PASS",
+      "captions": [
+        {
+          "track": "signal-en.vtt",
+          "cues": 3,
+          "end_seconds": 15.0
+        },
+        {
+          "track": "signal-ja.vtt",
+          "cues": 3,
+          "end_seconds": 15.0
+        }
+      ]
+    }
+  ],
+  "scope": "Local media codec metadata, full decode to null and caption file timing. No playback UI or external media claims."
+}

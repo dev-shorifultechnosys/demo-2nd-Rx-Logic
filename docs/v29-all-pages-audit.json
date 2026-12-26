@@ -1,0 +1,1400 @@
+{
+  "status": "PASS",
+  "routes": 148,
+  "pass_routes": 148,
+  "checks": 51984,
+  "categories": {
+    "main/header/footer": 148,
+    "single primary heading": 148,
+    "heading not empty": 148,
+    "document language": 148,
+    "route identity": 148,
+    "language counterpart": 148,
+    "responsive viewport": 148,
+    "page metadata": 148,
+    "private preview indexing": 148,
+    "localized alternate": 296,
+    "unique IDs": 148,
+    "ID references": 1018,
+    "control text or accessible name": 24148,
+    "non-placeholder link": 21702,
+    "safe new window": 808,
+    "image alt attribute": 1166,
+    "image source": 1166,
+    "control has label": 110,
+    "video source": 4,
+    "video user controls and poster": 4,
+    "video bilingual captions": 4,
+    "video localized default caption": 4,
+    "Japanese main content exists": 74
+  },
+  "runtime_js_syntax_files": 8,
+  "representative_palette_contrast": [
+    {
+      "text": "#132e3a",
+      "background": "#ffffff",
+      "contrast": 14.19,
+      "normal_text_4_5": true
+    },
+    {
+      "text": "#a94314",
+      "background": "#ffffff",
+      "contrast": 6.0,
+      "normal_text_4_5": true
+    },
+    {
+      "text": "#132e3a",
+      "background": "#f8981c",
+      "contrast": 6.42,
+      "normal_text_4_5": true
+    },
+    {
+      "text": "#ffffff",
+      "background": "#132e3a",
+      "contrast": 14.19,
+      "normal_text_4_5": true
+    },
+    {
+      "text": "#38545f",
+      "background": "#ffffff",
+      "contrast": 8.07,
+      "normal_text_4_5": true
+    }
+  ],
+  "errors": [],
+  "pages": [
+    {
+      "route": "404/index.html",
+      "language": "en",
+      "heading": "Let’s get you back.",
+      "checks": 325,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "build-vs-buy/index.html",
+      "language": "en",
+      "heading": "Build vs. Buy",
+      "checks": 331,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "careers/index.html",
+      "language": "en",
+      "heading": "Make safety your work.",
+      "checks": 337,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "case-studies/connected-safety-case/index.html",
+      "language": "en",
+      "heading": "Connected safety modernization",
+      "checks": 338,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "case-studies/index.html",
+      "language": "en",
+      "heading": "Evidence with context.",
+      "checks": 352,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "company/index.html",
+      "language": "en",
+      "heading": "The purpose behind the platform.",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "confirmation/index.html",
+      "language": "en",
+      "heading": "Your preview receipt.",
+      "checks": 321,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "contact/index.html",
+      "language": "en",
+      "heading": "Talk to the right team.",
+      "checks": 335,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "events/dia-annual-meeting-japan-2026/index.html",
+      "language": "en",
+      "heading": "DIA Annual Meeting Japan 2026",
+      "checks": 340,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "events/index.html",
+      "language": "en",
+      "heading": "Meet the safety community.",
+      "checks": 358,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "events/italian-pharmacovigilance-day-2026/index.html",
+      "language": "en",
+      "heading": "Italian Pharmacovigilance Day 2026",
+      "checks": 340,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "events/nordic-pharmacovigilance-day-2026/index.html",
+      "language": "en",
+      "heading": "Nordic Pharmacovigilance Day 2026",
+      "checks": 340,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "events/world-drug-safety-congress-americas-2026/index.html",
+      "language": "en",
+      "heading": "World Drug Safety Congress Americas 2026",
+      "checks": 340,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "index.html",
+      "language": "en",
+      "heading": "You discover medicines. We power drug safety.",
+      "checks": 498,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "innovation/index.html",
+      "language": "en",
+      "heading": "Innovation",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "insights/index.html",
+      "language": "en",
+      "heading": "Perspective into practice.",
+      "checks": 352,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "insights/unified-safety-data/index.html",
+      "language": "en",
+      "heading": "Why connected safety data matters",
+      "checks": 340,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "interact/index.html",
+      "language": "en",
+      "heading": "Knowledge.Connected.",
+      "checks": 388,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/404/index.html",
+      "language": "ja",
+      "heading": "目的のページへ。",
+      "checks": 326,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/build-vs-buy/index.html",
+      "language": "ja",
+      "heading": "内製と購入",
+      "checks": 332,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/careers/index.html",
+      "language": "ja",
+      "heading": "安全性を支える仕事へ。",
+      "checks": 338,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/case-studies/connected-safety-case/index.html",
+      "language": "ja",
+      "heading": "安全性業務の近代化",
+      "checks": 339,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/case-studies/index.html",
+      "language": "ja",
+      "heading": "背景がわかる根拠。",
+      "checks": 353,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/company/index.html",
+      "language": "ja",
+      "heading": "プラットフォームを支える使命。",
+      "checks": 345,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/confirmation/index.html",
+      "language": "ja",
+      "heading": "プレビュー受付。",
+      "checks": 322,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/contact/index.html",
+      "language": "ja",
+      "heading": "目的に合った窓口へ。",
+      "checks": 336,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/events/dia-annual-meeting-japan-2026/index.html",
+      "language": "ja",
+      "heading": "DIA 日本年会 2026",
+      "checks": 341,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/events/index.html",
+      "language": "ja",
+      "heading": "安全性コミュニティとつながる。",
+      "checks": 359,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/events/italian-pharmacovigilance-day-2026/index.html",
+      "language": "ja",
+      "heading": "イタリア・ファーマコビジランスデー 2026",
+      "checks": 341,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/events/nordic-pharmacovigilance-day-2026/index.html",
+      "language": "ja",
+      "heading": "北欧ファーマコビジランスデー 2026",
+      "checks": 341,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/events/world-drug-safety-congress-americas-2026/index.html",
+      "language": "ja",
+      "heading": "世界医薬品安全性会議 米州 2026",
+      "checks": 341,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/index.html",
+      "language": "ja",
+      "heading": "医薬品の発見を担う皆さま。医薬品の安全性を支えるRxLogix。",
+      "checks": 499,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/innovation/index.html",
+      "language": "ja",
+      "heading": "イノベーション",
+      "checks": 345,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/insights/index.html",
+      "language": "ja",
+      "heading": "知見を実践へ。",
+      "checks": 353,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/insights/unified-safety-data/index.html",
+      "language": "ja",
+      "heading": "安全性データ統合の重要性",
+      "checks": 341,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/interact/index.html",
+      "language": "ja",
+      "heading": "知識をつなげる。",
+      "checks": 389,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/leadership/index.html",
+      "language": "ja",
+      "heading": "使命を支える人々。",
+      "checks": 361,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/locations/index.html",
+      "language": "ja",
+      "heading": "地域を越えてつながる。",
+      "checks": 354,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/news/index.html",
+      "language": "ja",
+      "heading": "最新の動向。",
+      "checks": 359,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/news/pvone-ai-announcement/index.html",
+      "language": "ja",
+      "heading": "RxLogixがPVOne.AIを発表",
+      "checks": 345,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/news/signal-analytics-update/index.html",
+      "language": "ja",
+      "heading": "PV Signal と PV Analytics の導入情報",
+      "checks": 347,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/ownership-costs/index.html",
+      "language": "ja",
+      "heading": "総所有コスト",
+      "checks": 337,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/partners/index.html",
+      "language": "ja",
+      "heading": "連携を生むパートナーシップ。",
+      "checks": 326,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/architecture/index.html",
+      "language": "ja",
+      "heading": "一つのデータ基盤とインテリジェンス層。",
+      "checks": 392,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/index.html",
+      "language": "ja",
+      "heading": "一つの基盤で安全性業務を統合。",
+      "checks": 380,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-agreements/index.html",
+      "language": "ja",
+      "heading": "PV Agreements",
+      "checks": 359,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-analytics/index.html",
+      "language": "ja",
+      "heading": "PV Analytics",
+      "checks": 372,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-case-management/index.html",
+      "language": "ja",
+      "heading": "PV Case Management",
+      "checks": 373,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-central/index.html",
+      "language": "ja",
+      "heading": "PV Central",
+      "checks": 371,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-clinical/index.html",
+      "language": "ja",
+      "heading": "PV Clinical",
+      "checks": 359,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-datahub/index.html",
+      "language": "ja",
+      "heading": "PV DataHub",
+      "checks": 365,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-gateway/index.html",
+      "language": "ja",
+      "heading": "PV Gateway",
+      "checks": 359,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-portal/index.html",
+      "language": "ja",
+      "heading": "PV Portal",
+      "checks": 361,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-publisher/index.html",
+      "language": "ja",
+      "heading": "PV Publisher",
+      "checks": 371,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-quality/index.html",
+      "language": "ja",
+      "heading": "PV Quality",
+      "checks": 378,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-reports/index.html",
+      "language": "ja",
+      "heading": "PV Reports",
+      "checks": 367,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-risk-manager/index.html",
+      "language": "ja",
+      "heading": "PV Risk Manager",
+      "checks": 359,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-signal/index.html",
+      "language": "ja",
+      "heading": "PV Signal",
+      "checks": 380,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/platform/pv-triage/index.html",
+      "language": "ja",
+      "heading": "PV Triage",
+      "checks": 368,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/podcasts/index.html",
+      "language": "ja",
+      "heading": "安全性について語る。",
+      "checks": 351,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/privacy/index.html",
+      "language": "ja",
+      "heading": "選択を尊重します。",
+      "checks": 324,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/publications/index.html",
+      "language": "ja",
+      "heading": "根拠資料を探す。",
+      "checks": 355,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/publications/platform-guide/index.html",
+      "language": "ja",
+      "heading": "統合安全性プラットフォーム概要",
+      "checks": 341,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/pvone-ai/agents/index.html",
+      "language": "ja",
+      "heading": "ワークフロー別AIエージェント。",
+      "checks": 346,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/pvone-ai/governance/index.html",
+      "language": "ja",
+      "heading": "追跡可能な判断。",
+      "checks": 332,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/pvone-ai/index.html",
+      "language": "ja",
+      "heading": "責任あるインテリジェンス。",
+      "checks": 334,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/regulatory-adoption/index.html",
+      "language": "ja",
+      "heading": "規制当局での導入",
+      "checks": 336,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/request-a-demo/index.html",
+      "language": "ja",
+      "heading": "プラットフォームを体験する。",
+      "checks": 339,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/roi/index.html",
+      "language": "ja",
+      "heading": "投資対効果",
+      "checks": 340,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/safety-reporting/index.html",
+      "language": "ja",
+      "heading": "安全性情報はマーケティングと分離。",
+      "checks": 322,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/site-search/index.html",
+      "language": "ja",
+      "heading": "必要な情報を見つける。",
+      "checks": 331,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/animal-health/index.html",
+      "language": "ja",
+      "heading": "動物の健康",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/cosmetovigilance/index.html",
+      "language": "ja",
+      "heading": "化粧品安全性",
+      "checks": 352,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/human-health/index.html",
+      "language": "ja",
+      "heading": "ヒトの健康",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/index.html",
+      "language": "ja",
+      "heading": "異なる領域に、一つの統合アプローチ。",
+      "checks": 342,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/medical-affairs/index.html",
+      "language": "ja",
+      "heading": "メディカルアフェアーズ",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/medical-devices/index.html",
+      "language": "ja",
+      "heading": "医療機器",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/medical-inquiries/index.html",
+      "language": "ja",
+      "heading": "医療情報問い合わせ",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/medication-errors/index.html",
+      "language": "ja",
+      "heading": "投薬ミス",
+      "checks": 352,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/solutions/product-safety-complaints/index.html",
+      "language": "ja",
+      "heading": "製品安全性・苦情",
+      "checks": 352,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/trust/index.html",
+      "language": "ja",
+      "heading": "トラストセンター",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/index.html",
+      "language": "ja",
+      "heading": "安全性業務を学ぶ。",
+      "checks": 377,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/pv-case-management-webinar/index.html",
+      "language": "ja",
+      "heading": "PV Case Management ウェビナー",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/pv-central-and-quality/index.html",
+      "language": "ja",
+      "heading": "PV Central & PV Quality ウェビナー",
+      "checks": 347,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/pv-publisher-october-2025/index.html",
+      "language": "ja",
+      "heading": "PV Publisher ウェビナー・2025年10月",
+      "checks": 347,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/pv-publisher-webinar/index.html",
+      "language": "ja",
+      "heading": "PV Publisher ウェビナー",
+      "checks": 347,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/pv-reports-and-analytics/index.html",
+      "language": "ja",
+      "heading": "PV Reports & Analytics ウェビナー",
+      "checks": 347,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/pv-signal-and-analytics/index.html",
+      "language": "ja",
+      "heading": "PV Signal & PV Analytics ウェビナー",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/safety-in-a-box-march-2026/index.html",
+      "language": "ja",
+      "heading": "Safety-in-a-Box ウェビナー",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/safety-in-a-box-october-2025/index.html",
+      "language": "ja",
+      "heading": "Safety-in-a-Box ウェビナー・2025年10月",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/webinars/signal-detection-walkthrough/index.html",
+      "language": "ja",
+      "heading": "シグナル検出：アラートから評価へ",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ja/why-rxlogix/index.html",
+      "language": "ja",
+      "heading": "RxLogixを選ぶ理由",
+      "checks": 352,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "leadership/index.html",
+      "language": "en",
+      "heading": "People behind the purpose.",
+      "checks": 360,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "locations/index.html",
+      "language": "en",
+      "heading": "Connected across regions.",
+      "checks": 353,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "news/index.html",
+      "language": "en",
+      "heading": "What is changing.",
+      "checks": 358,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "news/pvone-ai-announcement/index.html",
+      "language": "en",
+      "heading": "RxLogix announces PVOne.AI",
+      "checks": 344,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "news/signal-analytics-update/index.html",
+      "language": "en",
+      "heading": "PV Signal and PV Analytics deployment update",
+      "checks": 346,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "ownership-costs/index.html",
+      "language": "en",
+      "heading": "Ownership Costs",
+      "checks": 336,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "partners/index.html",
+      "language": "en",
+      "heading": "Build connected partnerships.",
+      "checks": 325,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/architecture/index.html",
+      "language": "en",
+      "heading": "One data foundation.One intelligence layer.",
+      "checks": 391,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/index.html",
+      "language": "en",
+      "heading": "One platform.Every safety workflow.",
+      "checks": 379,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-agreements/index.html",
+      "language": "en",
+      "heading": "PV Agreements",
+      "checks": 358,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-analytics/index.html",
+      "language": "en",
+      "heading": "PV Analytics",
+      "checks": 371,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-case-management/index.html",
+      "language": "en",
+      "heading": "PV Case Management",
+      "checks": 372,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-central/index.html",
+      "language": "en",
+      "heading": "PV Central",
+      "checks": 370,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-clinical/index.html",
+      "language": "en",
+      "heading": "PV Clinical",
+      "checks": 358,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-datahub/index.html",
+      "language": "en",
+      "heading": "PV DataHub",
+      "checks": 364,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-gateway/index.html",
+      "language": "en",
+      "heading": "PV Gateway",
+      "checks": 358,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-portal/index.html",
+      "language": "en",
+      "heading": "PV Portal",
+      "checks": 360,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-publisher/index.html",
+      "language": "en",
+      "heading": "PV Publisher",
+      "checks": 370,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-quality/index.html",
+      "language": "en",
+      "heading": "PV Quality",
+      "checks": 377,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-reports/index.html",
+      "language": "en",
+      "heading": "PV Reports",
+      "checks": 366,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-risk-manager/index.html",
+      "language": "en",
+      "heading": "PV Risk Manager",
+      "checks": 358,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-signal/index.html",
+      "language": "en",
+      "heading": "PV Signal",
+      "checks": 379,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "platform/pv-triage/index.html",
+      "language": "en",
+      "heading": "PV Triage",
+      "checks": 367,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "podcasts/index.html",
+      "language": "en",
+      "heading": "Conversations in safety.",
+      "checks": 350,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "privacy/index.html",
+      "language": "en",
+      "heading": "Your choices matter.",
+      "checks": 323,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "publications/index.html",
+      "language": "en",
+      "heading": "Explore the evidence.",
+      "checks": 354,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "publications/platform-guide/index.html",
+      "language": "en",
+      "heading": "Unified safety platform — overview",
+      "checks": 340,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "pvone-ai/agents/index.html",
+      "language": "en",
+      "heading": "AI agents, by workflow.",
+      "checks": 345,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "pvone-ai/governance/index.html",
+      "language": "en",
+      "heading": "A traceable decision.",
+      "checks": 331,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "pvone-ai/index.html",
+      "language": "en",
+      "heading": "Intelligence withaccountability.",
+      "checks": 333,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "regulatory-adoption/index.html",
+      "language": "en",
+      "heading": "Regulatory Adoption",
+      "checks": 335,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "request-a-demo/index.html",
+      "language": "en",
+      "heading": "See the platformin action.",
+      "checks": 338,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "roi/index.html",
+      "language": "en",
+      "heading": "ROI",
+      "checks": 339,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "safety-reporting/index.html",
+      "language": "en",
+      "heading": "Safety information.Separate from marketing.",
+      "checks": 321,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "site-search/index.html",
+      "language": "en",
+      "heading": "Find what matters.",
+      "checks": 330,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/animal-health/index.html",
+      "language": "en",
+      "heading": "Animal Health",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/cosmetovigilance/index.html",
+      "language": "en",
+      "heading": "Cosmetovigilance",
+      "checks": 351,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/human-health/index.html",
+      "language": "en",
+      "heading": "Human Health",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/index.html",
+      "language": "en",
+      "heading": "Different domains.One unified approach.",
+      "checks": 341,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/medical-affairs/index.html",
+      "language": "en",
+      "heading": "Medical Affairs",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/medical-devices/index.html",
+      "language": "en",
+      "heading": "Medical Devices",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/medical-inquiries/index.html",
+      "language": "en",
+      "heading": "Medical Inquiries",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/medication-errors/index.html",
+      "language": "en",
+      "heading": "Medication Errors",
+      "checks": 351,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "solutions/product-safety-complaints/index.html",
+      "language": "en",
+      "heading": "Product Safety & Complaints",
+      "checks": 351,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "trust/index.html",
+      "language": "en",
+      "heading": "Trust Center",
+      "checks": 343,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/index.html",
+      "language": "en",
+      "heading": "Learn from safety workflows.",
+      "checks": 376,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/pv-case-management-webinar/index.html",
+      "language": "en",
+      "heading": "PV Case Management Webinar",
+      "checks": 342,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/pv-central-and-quality/index.html",
+      "language": "en",
+      "heading": "PV Central & PV Quality Webinar",
+      "checks": 346,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/pv-publisher-october-2025/index.html",
+      "language": "en",
+      "heading": "PV Publisher Webinar — October 2025",
+      "checks": 346,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/pv-publisher-webinar/index.html",
+      "language": "en",
+      "heading": "PV Publisher Webinar",
+      "checks": 346,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/pv-reports-and-analytics/index.html",
+      "language": "en",
+      "heading": "PV Reports & Analytics Webinar",
+      "checks": 346,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/pv-signal-and-analytics/index.html",
+      "language": "en",
+      "heading": "PV Signal & PV Analytics Webinar",
+      "checks": 342,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/safety-in-a-box-march-2026/index.html",
+      "language": "en",
+      "heading": "Safety-in-a-Box Webinar",
+      "checks": 342,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/safety-in-a-box-october-2025/index.html",
+      "language": "en",
+      "heading": "Safety-in-a-Box Webinar — October 2025",
+      "checks": 342,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "webinars/signal-detection-walkthrough/index.html",
+      "language": "en",
+      "heading": "Signal detection: from alert to assessment",
+      "checks": 342,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    },
+    {
+      "route": "why-rxlogix/index.html",
+      "language": "en",
+      "heading": "Why RxLogix",
+      "checks": 351,
+      "errors": [],
+      "browser_visual": "NOT RUN",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Static route-level semantic checks and representative palette contrast; not a browser, WCAG certification, Japanese translation review, or external link review."
+}

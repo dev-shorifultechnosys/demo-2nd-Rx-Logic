@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "file_reference_checks": 25702,
+  "fragment_checks": 696,
+  "clickable_local_links": 20984,
+  "language_switches": 148,
+  "module_menu_links": 4144,
+  "homepage_main_local_links": 110,
+  "homepage_intent_checks": 2,
+  "english_home_intro_checks": 11,
+  "html_files_checked": 152,
+  "scope": "Strict file URL resolution on disk; no implicit index.html fallback; no browser rendering or click automation"
+}
