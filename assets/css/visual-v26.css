@@ -1,0 +1,128 @@
+/* V26 — purpose-led visuals, existing RxLogix navy / teal / orange system.
+   Editorial scenes are illustrative; the browser renders no invented product UI.
+   The atlas is loaded locally, once, in 3:2 cells. */
+.v26-scene{margin:0;min-width:0;width:100%;border-radius:12px;overflow:hidden;background:#e8f1f4}
+.v26-scene-image{width:100%;aspect-ratio:1.5;background-image:url('../images/v26-domain-atlas.webp');background-size:300% 300%;background-position:var(--scene-x) var(--scene-y);background-repeat:no-repeat}
+.v26-scene figcaption{padding:9px 13px;font-size:.76rem;line-height:1.45;color:#496477;background:#fff;border-top:1px solid #d8e5eb}
+main .page-hero .v26-scene{box-shadow:0 14px 35px #132e4318}
+main .v26-domain-proof{padding:0;gap:0;overflow:hidden;display:block}
+main .v26-domain-proof .v26-scene{border-radius:0;box-shadow:none}
+main .v26-domain-recommendation{display:flex;gap:14px;align-items:flex-start;padding:clamp(17px,2vw,25px);min-width:0}
+main .v26-domain-recommendation>div{min-width:0}
+main .v26-domain-recommendation .v24-domain-icon{margin-top:2px}
+main .v26-domain-recommendation h2{margin-top:3px}
+main .v24-domain-hero .page-hero-inner{align-items:center;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)}
+html[lang=en] body[data-page="solutions/cosmetovigilance/"] main .v24-domain-hero h1{font-size:clamp(2rem,3.8vw,4.1rem);max-width:none;word-break:normal;overflow-wrap:normal;text-wrap:wrap;letter-spacing:-.047em}
+main .v26-domain-card{padding:0;overflow:hidden;height:100%;display:flex;flex-direction:column;align-items:stretch}
+main .v26-domain-card .v26-scene{border-radius:0}
+main .v26-domain-card-copy{padding:clamp(14px,1.5vw,22px);display:flex;flex-direction:column;flex:1;gap:7px;align-items:flex-start;min-width:0}
+main .v26-domain-card-copy h3{margin:5px 0 0;overflow-wrap:normal;font-size:clamp(1rem,1.3vw,1.16rem)}
+main .v26-domain-card-copy p{margin:0 0 8px}
+main .v26-domain-card-copy>span:last-child{margin-top:auto;display:inline-flex;gap:6px;align-items:center}
+main .v26-domain-card-copy>span:last-child svg{width:17px;height:17px;flex:none}
+main .v26-domain-card-copy .v11-symbol{width:36px;height:36px}
+main .v26-domain-card:hover .v26-scene-image{filter:contrast(1.03)}
+/* Process relationship rather than a faux software screen. */
+main .v26-flow{--flow-ink:#fff;--flow-soft:#d1e7ed;--flow-primary:#22556b;--flow-line:#658c98;display:flex;flex-direction:column;gap:0;min-width:0;padding:16px;background:linear-gradient(135deg,#112e43,#194c62);color:var(--flow-ink);border:1px solid #35667b;border-radius:10px}
+main .v26-flow-node{display:flex;align-items:center;gap:12px;padding:13px 14px;background:#f4f9fa0f;border:1px solid #ffffff27;border-radius:8px;min-width:0}
+main .v26-flow-node>div{min-width:0;flex:1}
+main .v26-flow-node small{display:block;font-weight:600;line-height:1.4;color:var(--flow-soft);font-size:.85rem;overflow-wrap:anywhere}
+main .v26-flow-node strong{display:block;margin-top:3px;line-height:1.35;color:white;font-size:1rem;overflow-wrap:anywhere}
+main .v26-flow-icon{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:8px;background:#e6f5f6;color:#174b60}
+main .v26-flow-icon svg{width:22px;height:22px;display:block;stroke-width:1.8}
+main .v26-flow .v26-flow-node:last-child{background:#1c76514d;border-color:#81c8ab66}
+main .v26-flow .v26-flow-node:last-child .v26-flow-icon{background:#cceadf;color:#175c44}
+main .v26-connector{display:grid;place-items:center;height:22px;padding:2px;align-self:center;color:#a3c6d3}
+main .v26-connector svg{width:19px;height:19px;transform:rotate(90deg)}
+main .v25-variant-priority-compare .v26-flow:not(.v26-flow-compact){display:grid;grid-template-columns:1fr 1fr;gap:9px}
+main .v25-variant-priority-compare .v26-flow:not(.v26-flow-compact) .v26-connector{display:none}
+main .v25-variant-priority-compare .v26-flow:not(.v26-flow-compact) .v26-flow-node{flex-direction:column;align-items:flex-start}
+main .v25-variant-priority-compare .v26-flow:not(.v26-flow-compact) .v26-flow-node:first-child{border-color:#fbb47e99;background:#b7522838}
+main .v25-variant-priority-compare .v26-flow:not(.v26-flow-compact) .v26-flow-node:first-child .v26-flow-icon{background:#ffdfc2;color:#934019}
+main .v26-flow.v26-flow-compact{display:flex;flex-direction:row;align-items:stretch;padding:12px;gap:8px;background:#fff;border:1px solid #d3e4ea;color:#183849;--flow-soft:#19384a}
+main .v26-flow-compact .v26-flow-node{flex:1;flex-direction:column;justify-content:center;text-align:center;padding:13px 6px;background:#eef5f8;border-color:#d9e7ec;gap:8px}
+main .v26-flow-compact .v26-flow-node:last-child{background:#e9f4ee;border-color:#c7ddd0}
+main .v26-flow-compact .v26-flow-node>div{flex:none}
+main .v26-flow-compact .v26-flow-node small{font-weight:700;font-size:.88rem}
+main .v26-flow-compact .v26-connector{color:#42758a;align-self:center;flex:0 0 18px;height:auto}
+main .v26-flow-compact .v26-connector svg{transform:none}
+main .v26-workflow-overview{margin:0 0 24px}
+main .v25-domain-next .v26-flow{margin-top:25px}
+body[data-page=""] main .v5-product-image .v26-flow{width:100%;flex:1;min-height:0;align-items:stretch;padding:7px;gap:3px;background:transparent;border:none}
+body[data-page=""] main .v5-product-image .v26-flow-node{padding:5px 2px;gap:5px;justify-content:center}
+body[data-page=""] main .v5-product-image .v26-flow-icon{height:30px;width:30px}
+body[data-page=""] main .v5-product-image .v26-flow-icon svg{height:20px;width:20px}
+body[data-page=""] main .v5-product-image .v26-flow-node small{font-size:clamp(.7rem,1vw,.86rem);overflow-wrap:anywhere}
+body[data-page=""] main .v5-product-image .v26-connector{flex-basis:12px;padding:0}
+body[data-page=""] main .v5-product-image .v26-connector svg{width:13px}
+main .v26-company-intro{margin-bottom:24px}
+main .v26-company-intro p{max-width:74ch}
+main .v26-company-evidence{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#edf5f7;border-radius:12px;padding:24px;margin:0 0 25px;border:1px solid #cde0e6}
+main .v26-company-evidence>div{display:flex;align-items:center;gap:12px;flex:1 1 180px}
+main .v26-company-evidence>div strong{font-size:2.6rem;line-height:1;color:#a74616}
+main .v26-company-evidence>div span{color:#25475b;font-weight:600}
+main .v26-leaders .value-card{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:23px}
+main .v26-leaders .value-card:first-child{border-top:3px solid #a74616}
+main .v26-leaders .value-card h3,main .v26-leaders .value-card p{margin:0}
+main .v26-leader-scope{font-size:.88rem;color:#35586b;margin-bottom:8px;line-height:1.4}
+main .v26-leaders .value-card a{margin-top:auto;padding-block:8px;min-height:44px}
+main .v26-regions{background:linear-gradient(145deg,#112e43,#20586a);color:#fff;border-radius:13px;box-shadow:0 16px 32px #15334020;padding:clamp(20px,2.5vw,34px);min-width:0}
+main .v26-region-total{display:flex;align-items:center;gap:15px;margin-bottom:20px}
+main .v26-region-total strong{font-size:clamp(2.7rem,5vw,4.3rem);line-height:1;color:#ffb77f}
+main .v26-region-total span{font-weight:600;font-size:1.1rem}
+main .v26-region-cards{display:grid;gap:8px}
+main .v26-region-cards>div{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:1px 12px;background:#ffffff0d;border:1px solid #ffffff26;border-radius:7px;padding:12px}
+main .v26-region-cards .v11-symbol{grid-row:span 2}
+main .v26-region-cards strong,main .v26-region-cards small{color:#fff}
+main .v26-regions .note{margin:13px 0 0;color:#d1e1e8}
+main .v26-jobs{margin:32px 0}
+main .v26-team-grid h3{margin:10px 0 0}
+main .v26-job{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px;margin:8px 0;border:1px solid #d4e3e8;border-radius:10px}
+main .v26-job>div{display:flex;align-items:center;gap:14px;min-width:0}
+main .v26-job h3{margin:0;font-size:1.16rem}
+main .v26-job p{margin:5px 0 0;font-size:.92rem}
+main .v26-job[hidden]{display:none!important}
+main .v11-company-grid .text-link,main .v11-contact-grid .text-link,main .v24-ai-purpose .text-link{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+main .v11-company-grid .text-link svg,main .v11-contact-grid .text-link svg{display:inline-block}
+@media(max-width:960px){
+ main .v24-domain-hero .page-hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ main .v26-domain-card-copy h3{overflow-wrap:anywhere}
+}
+@media(max-width:700px){
+ main .v24-domain-hero .page-hero-inner{grid-template-columns:minmax(0,1fr)}
+ html[lang=en] body[data-page="solutions/cosmetovigilance/"] main .v24-domain-hero h1{font-size:clamp(1.85rem,7.75vw,3.4rem)}
+ main .v26-domain-proof .v26-scene-image{aspect-ratio:1.5}
+ main .v26-domain-recommendation{gap:10px;padding:15px}
+ main .v26-flow{padding:12px}
+ main .v26-flow.v26-flow-compact:not(.v5-product-image .v26-flow){flex-direction:column;align-items:stretch;gap:4px}
+ main .v26-flow-compact:not(.v5-product-image .v26-flow) .v26-flow-node{flex-direction:row;justify-content:flex-start;text-align:left;padding:10px}
+ main .v26-flow-compact:not(.v5-product-image .v26-flow) .v26-connector svg{transform:rotate(90deg)}
+ main .v26-flow-compact:not(.v5-product-image .v26-flow) .v26-connector{height:20px;flex:auto}
+ main .v26-flow-compact:not(.v5-product-image .v26-flow) .v26-flow-node>div{flex:1}
+ main .v26-job{align-items:flex-start;flex-direction:column;gap:10px}
+ main .v26-job .btn{width:100%}
+ main .v26-domain-card-copy h3{font-size:1.1rem}
+ main .v26-company-evidence{gap:14px;padding:18px}
+}
+@media(prefers-reduced-motion:reduce){main .v26-scene,main .v26-scene-image{transition:none!important;animation:none!important}}
+main .v26-domain-card{gap:0}
+main .v26-domain-card-copy>span:last-child{font-size:.9rem;color:#a74616;font-weight:700}
+main .v26-job-filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+main .v26-job-filters label{display:grid;gap:5px;font-weight:600;font-size:.88rem}
+main .v26-job-filters select{min-height:44px;padding:8px 14px;max-width:100%;background:#fff}
+main .v26-leaders details{width:100%;margin-top:auto}
+main .v26-leaders details summary{cursor:pointer;padding:10px 0;min-height:44px}
+main .v26-leaders details p{padding:6px 0}
+main .v26-milestones{margin:32px 0}
+main .v26-milestone-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+main .v26-milestone-grid article{border-top:3px solid #a74616;background:#f2f7f9;border-radius:10px;padding:clamp(16px,2vw,24px)}
+main .v26-milestone-grid strong{display:block;font-size:2rem;color:#a74616;line-height:1}
+main .v26-milestone-grid h3{margin:10px 0}
+main .v26-source-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+main .v26-source-pair .v26-flow-node{flex-direction:column;align-items:flex-start}
+main .v26-bar-compare{padding:16px 10px}
+main .v26-bar-compare small{color:#d1e7ed}
+main .v26-bar-compare>div{height:26px;background:#ffffff16;border-radius:5px;margin:4px 0 10px}
+main .v26-bar-compare i{background:#84cbb3;color:#143d37;font-style:normal;display:block;height:100%;border-radius:5px;text-align:right;padding-right:9px;font-weight:700}
+main .v26-bar-compare>div:last-child i{background:#c4dfeb;color:#173c50}
+@media(max-width:700px){main .v26-milestone-grid{grid-template-columns:1fr}main .v26-job-filters{width:100%}main .v26-job-filters label{flex:1 1 135px}}

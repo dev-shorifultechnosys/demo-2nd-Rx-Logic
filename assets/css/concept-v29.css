@@ -1,0 +1,82 @@
+/* V29: synchronized repeating hero architecture. The static diagram is always
+   legible. All visual stages share one timeline; there is no imperative timer.
+   Animation is purely schematic, not a live AI or safety-data transaction. */
+main .v29-flow {
+  --flow-cycle:7.2s;
+  --flow-left:calc(16.666667% - var(--branch-gap)/3);
+  --flow-right:calc(83.333333% + var(--branch-gap)/3);
+}
+main .v29-flow .v27-network-lines i::before {
+  animation:none;opacity:0;
+}
+main .v29-flow .v29-horizontal-packet {
+  position:absolute;display:block;pointer-events:none;z-index:3;
+  top:50%;left:50%;width:7px;height:7px;border-radius:50%;
+  transform:translate(-50%,-50%);background:var(--pulse-color);
+  box-shadow:0 0 0 3px #f8981c24;opacity:0;
+}
+main .v29-flow .v29-left {--branch-end:var(--flow-left)}
+main .v29-flow .v29-right {--branch-end:var(--flow-right)}
+main .v29-flow .v27-network-lines-bottom .v29-horizontal-packet {box-shadow:0 0 0 3px #7ac14235}
+/* A subtle inset highlight preserves focus outlines, without hiding labels,
+   scaling cards or shifting the grid. */
+main .v29-flow .v27-network-ai,
+main .v29-flow .v27-network-data,
+main .v29-flow .v27-core-node {animation:none;position:relative}
+main .v29-flow .v27-network-ai::after,
+main .v29-flow .v27-network-data::after,
+main .v29-flow .v27-core-node::after {
+  content:"";position:absolute;inset:0;border-radius:inherit;
+  pointer-events:none;opacity:0;box-shadow:inset 0 0 0 2px #f8981c,0 0 18px #f8981c30;
+}
+main .v29-flow .v27-core-node::after {
+  box-shadow:inset 0 0 0 2px var(--node-stripe),0 0 18px #132e3a16;
+}
+main .v29-flow .v27-network-data::after {
+  box-shadow:inset 0 0 0 2px #7ac142,0 0 18px #7ac14242;
+}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-ai::after {animation:v29-ai-stage var(--flow-cycle) linear infinite}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-core .v27-core-node::after {animation:v29-core-stage var(--flow-cycle) linear infinite}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-data::after {animation:v29-data-stage var(--flow-cycle) linear infinite}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-lines:not(.v27-network-lines-bottom) i::before {animation:v29-upper-side var(--flow-cycle) linear infinite}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-lines:not(.v27-network-lines-bottom) i:nth-child(2)::before {animation:v29-upper-center var(--flow-cycle) linear infinite}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-lines:not(.v27-network-lines-bottom) .v29-horizontal-packet {animation:v29-split var(--flow-cycle) linear infinite}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-lines-bottom i::before {animation:v29-lower-side var(--flow-cycle) linear infinite}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-lines-bottom i:nth-child(2)::before {animation:v29-lower-center var(--flow-cycle) linear infinite}
+main .v29-flow:is([data-flow-motion="running"],[data-flow-motion="paused"]) .v27-network-lines-bottom .v29-horizontal-packet {animation:v29-merge var(--flow-cycle) linear infinite}
+main .v29-flow[data-flow-motion="paused"] *,main .v29-flow[data-flow-motion="paused"] *::before,main .v29-flow[data-flow-motion="paused"] *::after {animation-play-state:paused!important}
+/* Sequence: intelligence → split → three connected products → merge →
+   data foundation → repeat. Connector packets follow the actual visible lines. */
+@keyframes v29-ai-stage {0%{opacity:0}5%,10%{opacity:.85}17%,100%{opacity:0}}
+@keyframes v29-upper-center {0%,7%{top:0%;opacity:0}9%{top:0%;opacity:1}18%,29%{top:50%;opacity:1}40%{top:100%;opacity:1}42%,100%{top:100%;opacity:0}}
+@keyframes v29-split {0%,17%{left:50%;opacity:0}18%{left:50%;opacity:1}29%{left:var(--branch-end);opacity:1}30%,100%{left:var(--branch-end);opacity:0}}
+@keyframes v29-upper-side {0%,28%{top:50%;opacity:0}29%{top:50%;opacity:1}40%{top:100%;opacity:1}42%,100%{top:100%;opacity:0}}
+@keyframes v29-core-stage {0%,37%{opacity:0}43%,51%{opacity:.95}58%,100%{opacity:0}}
+@keyframes v29-lower-side {0%,52%{top:0%;opacity:0}54%{top:0%;opacity:1}65%{top:50%;opacity:1}66%,100%{top:50%;opacity:0}}
+@keyframes v29-merge {0%,64%{left:var(--branch-end);opacity:0}65%{left:var(--branch-end);opacity:1}76%{left:50%;opacity:1}77%,100%{left:50%;opacity:0}}
+@keyframes v29-lower-center {0%,52%{top:0%;opacity:0}54%{top:0%;opacity:1}65%,76%{top:50%;opacity:1}87%{top:100%;opacity:1}89%,100%{top:100%;opacity:0}}
+@keyframes v29-data-stage {0%,85%{opacity:0}90%,96%{opacity:.95}100%{opacity:0}}
+/* Control is a real button, with a 44px target and visible keyboard focus.
+   [hidden] explicitly takes precedence over layout rules. */
+main .v29-flow .v27-network-foot {gap:14px;justify-content:center;flex-wrap:wrap}
+main .v29-flow .v29-flow-control:not([hidden]) {
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid #cfdae0;border-radius:9px;padding:7px 11px;min-height:44px;
+  font:inherit;font-size:.82rem;font-weight:640;color:#38545f;background:#fff;cursor:pointer;
+}
+main .v29-flow .v29-flow-control:hover {border-color:#a94314;color:#a94314}
+main .v29-flow .v29-flow-control:focus-visible {outline:3px solid #9b420f;outline-offset:3px}
+main .v29-flow .v29-flow-control svg {display:block;width:15px;height:15px}
+main .v29-flow .v29-flow-control [hidden],main .v29-flow .v29-flow-control[hidden] {display:none!important}
+/* Slightly stronger hierarchy for the compact homepage domain directory. */
+main .v28-domain-grid .v27-domain-card {border-color:#cfdce2;background:#fcfdfd;box-shadow:0 2px 7px #17384807}
+main .v28-domain-grid .v27-domain-card:hover {background:#fffaf3;border-color:#e0ac6d}
+@media(max-width:540px) {
+  main .v29-flow .v27-network-foot {gap:8px;justify-content:space-between}
+  main .v29-flow .v29-flow-control:not([hidden]) {font-size:.76rem;padding-inline:8px}
+}
+@media(prefers-reduced-motion:reduce) {
+  main .v29-flow *, main .v29-flow *::before,main .v29-flow *::after {animation:none!important;transition:none!important}
+  main .v29-flow .v29-horizontal-packet,main .v29-flow .v29-flow-control {display:none!important}
+  main .v29-flow .v27-network-lines i::before {opacity:0!important}
+}

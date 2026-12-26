@@ -1,0 +1,298 @@
+/* RxLogix concept 02 / V28 — Unified Intelligence Architecture.
+   Brand logo pixel samples: orange #F8981C, green #7AC142.
+   Dark accessible type on brand orange; dark orange for text on white.
+   A white editorial hero with linked, animated architecture, no faux dashboard.
+   Motion is one short cycle, never needed to understand or operate the diagram. */
+:root {
+  --rx28-orange:#f8981c; --rx28-green:#7ac142;
+  --rx28-ink:#132e3a; --rx28-muted:#48616d; --rx28-rust:#a94314;
+  --rx28-white:#fff; --rx28-soft:#f5f7f8; --rx28-line:#dce5e8;
+  --orange:#f8981c; --orange-dark:#a94314; --orange-light:#fff3e2;
+  --v27-orange:#a94314; --v27-deep:#132e3a;
+}
+/* Header, shared actions and article links keep the V27 behavior, new palette. */
+.site-header {background:#fff;border-bottom-color:#e3e8eb}
+.site-header .header-demo.btn.primary,
+body[data-page=""] main .v28-hero .v27-hero-actions .btn.primary {
+  background:var(--rx28-orange);border-color:var(--rx28-orange);
+  color:var(--rx28-ink);box-shadow:none;
+}
+.site-header .header-demo.btn.primary:hover,
+body[data-page=""] main .v28-hero .v27-hero-actions .btn.primary:hover {
+  background:#e78511;border-color:#e78511;color:var(--rx28-ink);
+}
+main .btn.primary {background:#a94314;border-color:#a94314;color:white}
+main .btn.primary:hover {background:#84330e;border-color:#84330e;color:white}
+main .eyebrow {color:#a94314}
+main .eyebrow span {background:var(--rx28-orange)}
+main a:focus-visible,main button:focus-visible {outline:3px solid #9b420f;outline-offset:3px}
+
+/* Hero: open white space, no picture and no outer heavy dashboard panel. */
+body[data-page=""] main .v28-hero {
+  background:#fff;border-bottom:1px solid #e2e8eb;overflow:hidden;
+}
+body[data-page=""] main .v28-hero::before {
+  background:radial-gradient(ellipse at 80% 36%,#f1f8ed 0,transparent 38%),
+             radial-gradient(ellipse at 99% 91%,#fff2dc 0,transparent 28%);
+}
+main .v28-hero .v27-hero-inner {
+  grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);
+  gap:clamp(36px,4.4vw,76px);padding-block:clamp(50px,5.8vw,88px);align-items:center;
+}
+body[data-page=""] main .v28-hero .v27-hero-copy h1 {
+  font-size:clamp(3.2rem,5.05vw,5.15rem);font-weight:790;
+  line-height:1.015;letter-spacing:-.048em;color:#132e3a;text-wrap:balance;
+}
+body[data-page=""] main .v28-hero .v27-hero-copy h1 em {color:#a94314}
+html[lang="ja"] body[data-page=""] main .v28-hero .v27-hero-copy h1 {
+  font-size:clamp(2.35rem,3.6vw,3.9rem);letter-spacing:0;line-height:1.24;
+}
+body[data-page=""] main .v28-hero .v27-hero-copy p {
+  color:#38545f;max-width:42ch;font-size:clamp(1.04rem,1.3vw,1.23rem);
+  line-height:1.58;margin-block:22px 28px;
+}
+main .v28-hero .v27-hero-copy .eyebrow {margin-bottom:18px}
+main .v28-hero .v27-film-button {
+  border:1px solid #c5d3d9;color:#132e3a;background:#fff;
+}
+main .v28-hero .v27-film-button:hover {border-color:#a94314;background:#fff5e6}
+main .v28-hero .v27-film-button .v6-play-icon {background:#fff0d8;color:#9b420f}
+
+/* Live architecture. Three family nodes share the intelligence and data layers.
+   The links are plain HTML, so direct local file viewing works without JS. */
+main .v28-architecture.v27-network {
+  background:transparent;color:#132e3a;border:0;border-radius:0;
+  box-shadow:none;padding:0;overflow:visible;isolation:isolate;
+}
+main .v28-architecture.v27-network::before {
+  inset:-18px -22px -16px;opacity:.45;
+  background-image:radial-gradient(#b9c7cb 0.8px,transparent .8px);
+  background-size:20px 20px;mask-image:radial-gradient(ellipse,#000 3%,transparent 72%);
+}
+main .v28-architecture .v27-network-top {margin:0 0 20px;justify-content:center;text-align:center}
+main .v28-architecture .v27-network-top h2 {
+  color:#132e3a;font-size:clamp(1.45rem,2.15vw,2.25rem);font-weight:760;
+  line-height:1.2;letter-spacing:-.035em;margin:0;
+}
+main .v28-architecture .v27-network-ribbon {
+  padding:16px 19px;min-height:75px;border-radius:15px;
+  box-shadow:0 8px 22px #1537480c;gap:14px;
+}
+main .v28-architecture .v27-network-ai {
+  width:82%;margin:auto;background:#fff5e8;border:1px solid #f5ca8e;
+  color:#132e3a;border-top:4px solid var(--rx28-orange);
+}
+main .v28-architecture .v27-network-ai .v27-node-icon {
+  background:var(--rx28-orange);color:#132e3a;border-radius:12px;
+}
+main .v28-architecture .v27-network-ai>svg {color:#a94314}
+main .v28-architecture .v27-network-data {
+  background:#132e3a;color:#fff;border:1px solid #244659;
+  border-bottom:4px solid var(--rx28-green);border-radius:13px;
+  box-shadow:0 12px 28px #16344218;
+}
+main .v28-architecture .v27-network-data .v27-node-icon {
+  background:#d9efc5;color:#254c24;border-radius:12px;
+}
+main .v28-architecture .v27-network-data small {color:#d9e9df}
+main .v28-architecture .v27-network-data>svg {color:#b3dd8c}
+main .v28-architecture .v27-network-ribbon strong {font-size:1.18rem;line-height:1.2}
+main .v28-architecture .v27-network-ribbon small {font-size:.84rem;line-height:1.32;margin-top:4px}
+main .v28-architecture {--branch-gap:clamp(9px,1.2vw,16px)}
+main .v28-architecture .v27-network-core {gap:var(--branch-gap)}
+main .v28-architecture .v27-core-node {
+  --node:#365b72;--node-bg:#edf3f6;--node-stripe:#78a0b6;
+  background:#fff;border:1px solid #d7e2e7;border-top:4px solid var(--node-stripe);
+  padding:18px 14px 14px;min-height:167px;border-radius:14px;
+  box-shadow:0 8px 20px #1c455d0c;gap:9px;
+}
+main .v28-architecture .v27-node-report {--node:#a94314;--node-bg:#fff3e1;--node-stripe:var(--rx28-orange)}
+main .v28-architecture .v27-node-signal {--node:#2b652b;--node-bg:#eef7e7;--node-stripe:var(--rx28-green)}
+main .v28-architecture .v27-core-node .v27-node-icon {
+  width:44px;height:44px;border-radius:12px;
+}
+main .v28-architecture .v27-core-node .v27-node-icon svg {width:26px;height:26px}
+main .v28-architecture .v27-core-node strong {
+  font-size:clamp(.94rem,1.32vw,1.22rem);line-height:1.13;letter-spacing:-.025em;
+  color:#132e3a;margin-top:1px;
+}
+main .v28-architecture .v27-core-node small {font-size:.82rem;color:#425d69;line-height:1.35}
+main .v28-architecture .v27-module-count {
+  font-size:.76rem;font-weight:620;color:#3d5a67;gap:5px;
+}
+main .v28-architecture .v27-module-dots i {width:7px;height:7px}
+main .v28-architecture .v27-node-arrow {color:var(--node);right:12px;top:20px}
+main .v28-architecture .v27-network-foot {margin:12px 0 0;justify-content:center}
+main .v28-architecture .v27-network-foot a {color:#a94314;text-decoration:none;min-height:44px;font-size:.91rem}
+main .v28-architecture .v27-network-foot a:hover {text-decoration:underline;box-shadow:none}
+main .v28-architecture a:focus-visible {outline:3px solid #9b420f;outline-offset:3px}
+main .v28-architecture .v27-core-node,main .v28-architecture .v27-network-ribbon {transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+main .v28-architecture .v27-core-node:hover,
+main .v28-architecture .v27-network-ribbon:hover {
+  border-color:#e7a54d;box-shadow:0 10px 28px #1c455d1c;transform:translateY(-2px);
+}
+
+/* Connector animation: lines are always visible, even with motion disabled.
+   The three brief packets each traverse a vertical branch. Static line color
+   remains after the one-shot sequence. No infinite autoplay, no hidden copy. */
+main .v28-architecture .v27-network-lines {
+  --link-color:#eda946;--pulse-color:#c87512;
+  height:36px;margin:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--branch-gap);
+}
+main .v28-architecture .v27-network-lines-bottom {
+  --link-color:#84bd58;--pulse-color:#397b24;
+}
+main .v28-architecture .v27-network-lines::before {border-top:2px solid var(--link-color);top:50%;left:calc(16.6667% - var(--branch-gap)/3);right:calc(16.6667% - var(--branch-gap)/3)}
+main .v28-architecture .v27-network-lines i::after {
+  width:2px;background:var(--link-color);height:50%;left:50%;transform:translateX(-50%);
+}
+main .v28-architecture .v27-network-lines i:nth-child(2)::after {height:100%}
+main .v28-architecture .v27-network-lines i::before {
+  --packet-start:50%;--packet-end:100%;--packet-delay:.35s;
+  content:"";position:absolute;left:50%;top:var(--packet-start);
+  transform:translate(-50%,-50%);width:7px;height:7px;border-radius:50%;
+  background:var(--pulse-color);box-shadow:0 0 0 3px #f8981c24;z-index:2;
+  opacity:0;animation:v28-packet 1.05s var(--packet-delay) ease-in-out 3 both;
+}
+main .v28-architecture .v27-network-lines i:nth-child(2)::before {
+  --packet-start:0%;--packet-end:100%;--packet-delay:0s;
+}
+main .v28-architecture .v27-network-lines-bottom i::before {
+  --packet-start:0%;--packet-end:50%;--packet-delay:.75s;box-shadow:0 0 0 3px #7ac14235;
+}
+main .v28-architecture .v27-network-lines-bottom i:nth-child(2)::before {
+  --packet-start:0%;--packet-end:100%;--packet-delay:.75s;
+}
+@keyframes v28-packet {
+  0% {top:var(--packet-start);opacity:0}
+  15% {opacity:1}
+  85% {opacity:1}
+  100% {top:var(--packet-end);opacity:0}
+}
+@keyframes v28-hero-entry {
+  from {transform:translateY(7px);opacity:.88}
+  to {transform:translateY(0);opacity:1}
+}
+main .v28-hero .v27-hero-copy {animation:v28-hero-entry .65s ease-out backwards}
+main .v28-architecture .v27-network-ai,
+main .v28-architecture .v27-core-node,
+main .v28-architecture .v27-network-data {animation:v28-hero-entry .65s ease-out backwards}
+main .v28-architecture .v27-core-node:nth-child(2) {animation-delay:.09s}
+main .v28-architecture .v27-core-node:nth-child(3) {animation-delay:.18s}
+main .v28-architecture .v27-network-data {animation-delay:.23s}
+
+/* Required selectable equation: four clearly defined full-label targets. */
+body[data-page=""] main .v27-equation-section {background:#fff;border-bottom:1px solid #e2e8eb}
+main .v27-equation {gap:9px;padding-block:19px}
+main .v27-equation-link {
+  border:1px solid #dce5e8;border-radius:14px;min-height:112px;
+  background:#fff;padding:15px 13px;box-shadow:0 3px 12px #17384806;
+}
+main .v27-equation-link strong {color:#a94314;font-weight:780;font-size:clamp(2.7rem,4.3vw,4.2rem)}
+main .v27-equation-link b {font-size:clamp(.87rem,1.08vw,1.08rem);color:#132e3a}
+main .v27-equation-link small {color:#48616d}
+main .v27-equation-link:hover {background:#fff9ee;border-color:#e3b165}
+main .v27-equation-arrow {background:#fff1dc;color:#9e4113}
+main .v27-times {color:#879ca5}
+
+/* HOM-05: return to a compact, scannable icon-led grid, precisely eight links. */
+body[data-page=""] main .v27-domains {padding-block:clamp(48px,5vw,74px);background:white}
+main .v28-domain-grid {gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+main .v28-domain-grid .v27-domain-card {
+  border:1px solid #dce5e8;border-radius:13px;background:#fff;
+}
+main .v28-domain-grid .v27-domain-info {min-height:90px;padding:14px;gap:11px}
+main .v28-domain-grid .v27-domain-icon {height:42px;width:42px;background:#fff1dd;color:#a94314;border-radius:12px}
+main .v28-domain-grid .v27-domain-icon svg {width:23px;height:23px}
+main .v28-domain-grid strong {font-size:.98rem;color:#132e3a}
+main .v28-domain-grid .v27-domain-card:hover {border-color:#f0ba73;background:#fffaf3}
+main .v28-domain-grid .v27-domain-info>svg {color:#a94314;width:17px;height:17px}
+
+/* Restore white-dominant supporting surfaces; green is a minor semantic accent. */
+body[data-page=""] main .v27-lifecycle,
+body[data-page=""] main .v27-trust,
+body[data-page=""] main .v7-about {background:#f5f7f8}
+body[data-page=""] main .v27-lifecycle .v5-cycle-ai>a {background:#132e3a;border-color:#132e3a}
+body[data-page=""] main .v27-lifecycle .v5-cycle-data {background:#eff7e7;border-color:#c9dfb8;color:#244d26}
+body[data-page=""] main .v27-lifecycle .v5-cycle-stages>a {background:#fff;border-color:#dee6e9}
+body[data-page=""] main .v27-ai {background:#132e3a}
+body[data-page=""] main .v27-ai h2 em {color:#ffb85e}
+body[data-page=""] main .v27-value-visual {background:#f6f8f9;border-color:#dbe5e9}
+body[data-page=""] main .v27-value-center {background:#132e3a}
+body[data-page=""] main .v5-case-visual {background:#132e3a}
+body[data-page=""] main .v5-cta,main .v11-end-cta {background:linear-gradient(110deg,#ffbd67,#f8981c)}
+body[data-page=""] main .v5-cta h2,main .v11-end-cta h2 {color:#132e3a}
+.site-footer.v5-footer {background:#132e3a}
+.site-footer.v5-footer .v5-footer-contact {background:#1c3d4c;border-color:#41616e}
+main .page-hero,main .v24-module-hero,main .v24-module-hero.v23-case-hero {
+  background:#fff;border-color:#e0e7ea;
+}
+main .page-hero::before {background:linear-gradient(90deg,#f8981c 0 13%,#7ac142 13% 19%,#e7ecef 19% 100%);height:4px}
+main .v25-workflow,main .v25-domain-next,main .section.soft,main .soft {background:#f5f7f8}
+main .v26-domain-recommendation {border-top-color:#f8981c}
+main .v26-domain-recommendation .v24-domain-icon {background:#eff7e7;color:#347535}
+main .v26-company-evidence,main .v26-milestone-grid article {background:#f5f7f8}
+main .v26-milestone-grid article {border-top-color:#f8981c}
+main .v11-value-band {background:#f5f7f8;border-color:#dce5e8}
+main .v11-intelligence,main .v11-ai-band,main .v11-dark,main .v20-ai {background:#132e3a}
+
+/* Reflow the open diagram without clipping labels at telephone sizes. */
+@media(max-width:1050px) {
+  main .v28-hero .v27-hero-inner {gap:32px}
+  main .v28-architecture .v27-core-node {padding:13px 11px;min-height:157px}
+  main .v28-architecture .v27-network-ribbon {min-height:68px;padding:11px 13px}
+  main .v27-equation-link {padding-inline:9px;min-height:102px}
+  main .v28-domain-grid .v27-domain-info {padding:12px;gap:9px}
+}
+@media(max-width:960px) {
+  main .v27-equation {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  main .v27-times {display:none}
+}
+@media(max-width:880px) {
+  main .v28-hero .v27-hero-inner {grid-template-columns:1fr;gap:34px;padding-block:40px}
+  body[data-page=""] main .v28-hero .v27-hero-copy h1 {font-size:clamp(2.65rem,7.3vw,4.75rem)}
+  html[lang="ja"] body[data-page=""] main .v28-hero .v27-hero-copy h1 {font-size:clamp(2rem,5.9vw,3.65rem)}
+  main .v28-architecture {width:100%;max-width:660px;justify-self:center}
+  main .v28-domain-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  main .v27-equation-link {min-height:90px}
+}
+@media(max-width:540px) {
+  main .v28-hero .v27-hero-inner {padding-block:34px;gap:30px}
+  body[data-page=""] main .v28-hero .v27-hero-copy h1 {font-size:clamp(2.35rem,10.4vw,3.55rem);line-height:1.045}
+  html[lang="ja"] body[data-page=""] main .v28-hero .v27-hero-copy h1 {font-size:clamp(1.8rem,7.7vw,2.55rem);line-height:1.24}
+  body[data-page=""] main .v28-hero .v27-hero-copy p {font-size:1rem;margin-block:17px 20px}
+  main .v28-hero .v27-hero-actions .btn {padding-inline:12px;font-size:.84rem;min-height:48px}
+  main .v28-architecture .v27-network-top {margin-bottom:15px}
+  main .v28-architecture .v27-network-top h2 {font-size:1.45rem}
+  main .v28-architecture .v27-network-ai {width:100%}
+  main .v28-architecture .v27-network-ribbon {min-height:60px;padding:10px 11px;gap:9px}
+  main .v28-architecture .v27-network-ribbon strong {font-size:1rem}
+  main .v28-architecture .v27-network-ribbon small {font-size:.76rem}
+  main .v28-architecture .v27-node-icon {width:36px;height:36px}
+  main .v28-architecture .v27-network-lines {height:27px}
+  main .v28-architecture {--branch-gap:6px}
+  main .v28-architecture .v27-core-node {padding:10px 7px 9px;min-height:134px;gap:7px;border-top-width:3px;border-radius:10px}
+  main .v28-architecture .v27-core-node .v27-node-icon {height:34px;width:34px;border-radius:9px}
+  main .v28-architecture .v27-core-node .v27-node-icon svg {width:20px;height:20px}
+  main .v28-architecture .v27-core-node strong {font-size:.85rem;line-height:1.18;overflow-wrap:break-word}
+  main .v28-architecture .v27-core-node small {font-size:.72rem;line-height:1.3}
+  main .v28-architecture .v27-module-count {font-size:.68rem;gap:4px}
+  main .v28-architecture .v27-module-dots {gap:3px}
+  main .v28-architecture .v27-module-dots i {width:5px;height:5px}
+  main .v28-architecture .v27-network-foot {margin-top:9px}
+  main .v28-architecture .v27-network-foot a {font-size:.84rem}
+  main .v27-equation {gap:7px;padding-block:13px}
+  main .v27-equation-link {padding:10px 8px;min-height:92px}
+  main .v27-equation-link strong {font-size:2.55rem}
+  main .v27-equation-link b {font-size:.83rem}
+  main .v28-domain-grid .v27-domain-info {min-height:74px;padding:10px 8px;gap:7px}
+  main .v28-domain-grid .v27-domain-icon {width:33px;height:33px;border-radius:9px}
+  main .v28-domain-grid .v27-domain-icon svg {width:19px;height:19px}
+  main .v28-domain-grid strong {font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce) {
+  main .v28-hero *,main .v28-hero *::before,main .v28-hero *::after,
+  main .v28-domain-grid *,main .v27-equation-link {animation:none!important;transition:none!important}
+  main .v28-architecture .v27-network-lines i::before {display:none}
+  main .v28-architecture a:hover {transform:none}
+}
